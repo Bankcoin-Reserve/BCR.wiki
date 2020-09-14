@@ -8,12 +8,22 @@
 * Mainnet PIVX 51473  BCR 51423
 * Testnet PIVX 51475  BCR 52425  (Low-priority, we will circle back around and create a testnet "next-week" or earliest convenience)
 
+### Mainnet seeds
+* 
+
 _* Used by Brandon to configure the 8 initial servers (docs todo [])_
 
 ## Testing Network (Step 1 of high-level plan)
 1. Rish: Create test genesis from PIVX fork with 1000 initially created coins, 2000 ceiling "soft-limit with the burning of any additional coins used to run the network." _**_
 2. Rish: On success, plan to push the codebase into the Bankcoin-Reserve/PIVX repository. Once this is done, let us tag this with the tag "BCR-Testing."
-3. Rish: Move forward to configure the system with the 3 million initial coins and 6 million coins ceiling. Tag codebase with "BCR-Launch." 
+3. Rish: Move forward to configure the system:
+- 3 Million Initial coins / 6 million coin total soft-circulation [Tag codebase with "BCR-Launch"]
+- Proof of Staking with a minimum staking of coins at 10,000 coins
+- 8 servers will be published, 4 of these will have testnet available
+- Testnet seed nodes: earth.bankcoinreserve.io, wind.bankcoinreserve.io, fire.bankcoinreserve.io, water.bankcoinreserve.io
+- Mainnet seed nodes: wood.bankcoinreserve.io, metal.bankcoinreserve.io, vacuum.bankcoinreserve.io, supremacy.bankcoinreserve.io
+- These machines will be available on the Google Cloud Platform. Each machine will be its own project, with identical configurations.
+
 4. Rish: As part of the test process, please document the steps required to create the Genesis block. Let's work on a strategy so as to have step-by-step instructions for **Nathanael** to be taken through a process to create us a public key that will be used in your final genesis import of the "BCR-Launch" tagged release. This will be something that he can accomplish ASAP, and we should be developing the thoughts required for him to either store or burn that key. If you would like me to step up and build a script that will produce us a key that is burnt or stored securely. Maybe you have some additional information that I could use to get this step moving forward for us.
 
 --- Genesis Block Creation Tool: https://github.com/Bankcoin-Reserve/node-genesis-block ---
