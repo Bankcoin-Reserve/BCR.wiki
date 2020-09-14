@@ -47,7 +47,9 @@ _** Notes: Develop locally or where it is convenient to get it going. Let Brando
 
 
 ## Cold-wallet staking (Step 3 of the high-level plan)
-Enable the Proof of Stake with 10,000 BCR mainnet coins across 8 nodes. These coins will be in cold storage while they perform their duty. These nodes will be only all the time
+Enable the Proof of Stake with 10,000 BCR mainnet coins across 8 nodes. These coins will be in cold storage while they perform their duty. 
+
+> * See the configuration process https://github.com/Bankcoin-Reserve/PIVX-SPMT
 
 ## Documentation / light paper (Step 4 of the high-level plan)
 
@@ -61,6 +63,8 @@ Integration of the blockchain explorer for the BCR (PIVX Core) blockchain.
 
 > * Search for Block, Transaction, Address, XPub
 
+> * https://github.com/Bankcoin-Reserve/blockbook
+> * Looking for the source code the active BCR explorer
 
 ## bankcoinreserve.io (Step 6 of the high-level plan)
 Update site content to support the new chain.
