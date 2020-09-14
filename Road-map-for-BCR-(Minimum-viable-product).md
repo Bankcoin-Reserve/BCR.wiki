@@ -1,12 +1,12 @@
-# Road map for BCR (PIVX Blockchain)
+# Road map for BCR (a PIVX Blockchain production)
 
 # High-level
 1. Create a test network to verify the ability to control the PIVX blockchain code, systems, and communication.
 2. 
 
 ## Server Ports * (unless Rish changes) from chainparamsbase.cpp
-Mainnet PIVX 51473  BCR 51423
-Testnet PIVX 51475  BCR 52425  (Low-priority, we will circle back around and create a testnet "next-week" or earliest convenience)
+* Mainnet PIVX 51473  BCR 51423
+* Testnet PIVX 51475  BCR 52425  (Low-priority, we will circle back around and create a testnet "next-week" or earliest convenience)
 
 _* Used by Brandon to configure the 8 initial servers (docs todo [])_
 
@@ -22,6 +22,8 @@ _* Used by Brandon to configure the 8 initial servers (docs todo [])_
 _** Notes: Develop locally or where it is convenient to get it going. Let Brandon Wilkins know of anything you require or will help you (call my cellular phone +1-805-455-7407 anytime, or on WhatsApp/Signal, do not hesitate to brute force me at all contact locations. Email: brandon@adgee.se)._
 
 6. Brandon: will recompile the MacOSX/Windows wallets and document the process to do so. We will work on creating the Android and IOS applications on the next set of release steps as this will take additional time to test. The recompiled clients will be rebranded with the Bankcoin Reserve and BCR ticker and made available on the updated https://bankcoinreserve.io site, initially to be hosted at bcr.adgee.se for verification and resolution of the final domain without the requirement to access the current hosting provider. We have Cloudflare access to the DNS and simplifies the final approval and migration of traffic.
+
+
 
 
 
