@@ -3,7 +3,7 @@
 # High-level
 1. Create a test network to verify the ability to control the PIVX blockchain code, systems, and communication.
 2. Create the mainnet network systems that will be populated with the updated codebase and seeded.
-3. Cold-wallet staking with 10,000 BCR on all mainnet nodes.
+3. Cold-wallet staking with 1,000,000 BCR evenly distributed to 8 to 10 mainnet nodes.
 4. Light-paper documentation overview of BCR blockchain
 5. Blockchain explorer for BCR mainnet blockchain
 6. Bankcoinreserve.io content update to new specification
