@@ -9,8 +9,9 @@
 6. bcr-gold.io content update to the new specification
 
 ## Server Ports * (unless Rish changes) from chainparamsbase.cpp [source code file]
-* Mainnet PIVX 51473  BCR 51423
-* Testnet PIVX 51475  BCR 52425  (Low-priority, we will circle back around and create a testnet "next-week" or earliest convenience)
+* Mainnet PIVX 51473 -> BCR 51423
+* Testnet PIVX 51475 -> BCR 52425  (Low-priority, we will circle back around and create a testnet "next-week" or earliest convenience)
+* 
 
 > ### Mainnet seeds
 > * 8 servers will be published, 4 of these will have testnet available
@@ -59,6 +60,14 @@ Enable the Proof of Stake with 10,000 BCR mainnet coins across 8 nodes. These co
 
 ## Blockbook blockchain explorer (Step 5 of the high-level plan)
 Integration of the Blockbook blockchain explorer for the BCR blockchain.
+
+```
+# Installation Debian 9 25 GB SSD (e2-small post-build)
+
+- Install Docker https://docs.docker.com/engine/install/debian/
+- Install build tools
+
+```
 
 > * https://wiki.trezor.io/User_manual:Running_a_local_instance_of_Trezor_Wallet_backend_(Blockbook)
 > * e2-medium with 25 GB SSD. Deployed to Germany.
