@@ -4,7 +4,7 @@
 1. Create a test network to verify the ability to control the PIVX blockchain code, systems, and communication.
 2. Create the mainnet network systems that will be populated with the updated codebase and seeded.
 3. Cold-wallet staking with 1,000,000 BCR evenly distributed to 8 to 10 mainnet nodes.
-4. Light-paper documentation overview of BCR blockchain
+4. Litepaper documentation overview of BCR blockchain
 5. Blockchain explorer for BCR mainnet blockchain
 6. bcr-gold.io content update to the new specification
 
@@ -51,7 +51,7 @@ Enable the Proof of Stake with 10,000 BCR mainnet coins across 8 nodes. These co
 
 > * See the configuration process https://github.com/Bankcoin-Reserve/PIVX-SPMT
 
-## Documentation / light paper (Step 4 of the high-level plan)
+## Documentation / lite paper (Step 4 of the high-level plan)
 
 > * Add documentation from https://pivx.org/ and updated for the BCR Mainnet configuration
 > * See existing Master node setup guide https://pivx.org/knowledge-base/masternode-setup-guide/
