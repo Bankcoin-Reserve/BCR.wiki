@@ -1,4 +1,4 @@
-# Road map for BCR (a PIVX Blockchain production)
+# Road map for BCR
 
 # High-level
 1. Create a test network to verify the ability to control the PIVX blockchain code, systems, and communication.
@@ -6,7 +6,7 @@
 3. Cold-wallet staking with 1,000,000 BCR evenly distributed to 8 to 10 mainnet nodes.
 4. Light-paper documentation overview of BCR blockchain
 5. Blockchain explorer for BCR mainnet blockchain
-6. Bankcoinreserve.io content update to new specification
+6. bcr-gold.io content update to the new specification
 
 ## Server Ports * (unless Rish changes) from chainparamsbase.cpp
 * Mainnet PIVX 51473  BCR 51423
@@ -65,6 +65,7 @@ Integration of the blockchain explorer for the BCR (PIVX Core) blockchain.
 > * Search for Block, Transaction, Address, XPub
 
 > * https://github.com/Bankcoin-Reserve/blockbook
+> * Blockchain explorer Merge added to the GitHub repository
 > * Looking for the source code the active BCR explorer
 
 ## bcr-gold.io (Step 6 of the high-level plan)
