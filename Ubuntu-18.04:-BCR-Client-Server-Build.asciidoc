@@ -20,13 +20,14 @@ sudo apt-get install libqt5gui5 libqt5core5a libqt5dbus5 libqt5svg5-dev libqt5ch
 
 
 # ./configure BDB_LIBS="-L${BDB_PREFIX}/lib -ldb_cxx-4.8" BDB_CFLAGS="-I${BDB_PREFIX}/include" 
-export BDB_PREFIX='/home/adgeese_lbc/pivx/db4'
+
 ./configure --enable-hardening --enable-cxx --disable-shared --with-pic BDB_LIBS="-L${BDB_PREFIX}/lib -ldb_cxx-4.8" BDB_CFLAGS="-I${BDB_PREFIX}/include"  --with-zmq --with-qrencode
 
 
+export BDB_PREFIX='/home/adgeese_lbc/pivx/db4'
 export NAME=satoshi
 export VERSION=4.2.0
-./gitian-build.py --docker -b $NAME $VERSION
+nohup ./gitian-build.py --docker -j 4 -m 13000 -b $NAME $VERSION &
 
 
 
