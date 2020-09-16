@@ -55,6 +55,7 @@ Enable the Proof of Stake with 10,000 BCR mainnet coins across 8 nodes. These co
 
 > * Add documentation from https://pivx.org/ and updated for the BCR Mainnet configuration
 > * See existing Master node setup guide https://pivx.org/knowledge-base/masternode-setup-guide/
+> * https://github.com/Bankcoin-Reserve/BCR/blob/master/doc/release-process.md Release Process
 
 ## Blockchain explorer (Step 5 of the high-level plan)
 Integration of the blockchain explorer for the BCR (PIVX Core) blockchain.
@@ -66,7 +67,7 @@ Integration of the blockchain explorer for the BCR (PIVX Core) blockchain.
 > * https://github.com/Bankcoin-Reserve/blockbook
 > * Looking for the source code the active BCR explorer
 
-## bankcoinreserve.io (Step 6 of the high-level plan)
+## bcr-gold.io (Step 6 of the high-level plan)
 Update site content to support the new chain.
 
 > * Manifesto, Road Map, Features, White Papers, Coin Configuration, Coin Specs, Resources
