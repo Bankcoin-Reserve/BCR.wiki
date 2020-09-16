@@ -5,7 +5,7 @@
 2. Create the mainnet network systems that will be populated with the updated codebase and seeded.
 3. Cold-wallet staking with 1,000,000 BCR evenly distributed to 8 to 10 mainnet nodes.
 4. Litepaper documentation overview of BCR blockchain
-5. Blockchain explorer for BCR mainnet blockchain
+5. Blockbook blockchain explorer for BCR mainnet blockchain (explorer.bcr-gold.io)
 6. bcr-gold.io content update to the new specification
 
 ## Server Ports * (unless Rish changes) from chainparamsbase.cpp [source code file]
@@ -51,22 +51,23 @@ Enable the Proof of Stake with 10,000 BCR mainnet coins across 8 nodes. These co
 
 > * See the configuration process https://github.com/Bankcoin-Reserve/PIVX-SPMT
 
-## Documentation / lite paper (Step 4 of the high-level plan)
+## Documentation/lite paper (Step 4 of the high-level plan)
 
 > * Add documentation from https://pivx.org/ and updated for the BCR Mainnet configuration
 > * See existing Master node setup guide https://pivx.org/knowledge-base/masternode-setup-guide/
 > * https://github.com/Bankcoin-Reserve/BCR/blob/master/doc/release-process.md Release Process
 
-## Blockchain explorer (Step 5 of the high-level plan)
-Integration of the blockchain explorer for the BCR (PIVX Core) blockchain.
+## Blockbook blockchain explorer (Step 5 of the high-level plan)
+Integration of the Blockbook blockchain explorer for the BCR blockchain.
 
-> * Two options: TREZOR Blockbook used by PIVX, or use the existing BCR Blockchain explorer with updates to the new node and RCP integrations.
-
+> * https://wiki.trezor.io/User_manual:Running_a_local_instance_of_Trezor_Wallet_backend_(Blockbook)
+> * e2-medium with 25 GB SSD. Deployed to Germany.
 > * Search for Block, Transaction, Address, XPub
-
 > * https://github.com/Bankcoin-Reserve/blockbook
-> * Blockchain explorer Merge added to the GitHub repository
-> * Looking for the source code the active BCR explorer
+> * https://github.com/trezor/blockbook/blob/master/docs/ports.md
+> * https://github.com/trezor/blockbook/blob/master/docs/config.md
+> * https://github.com/trezor/blockbook/blob/master/configs/coins/pivx.json
+> * https://github.com/trezor/blockbook/blob/master/configs/coins/pivx_testnet.json
 
 ## bcr-gold.io (Step 6 of the high-level plan)
 Update site content to support the new chain.
