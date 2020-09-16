@@ -8,7 +8,7 @@
 5. Blockchain explorer for BCR mainnet blockchain
 6. bcr-gold.io content update to the new specification
 
-## Server Ports * (unless Rish changes) from chainparamsbase.cpp
+## Server Ports * (unless Rish changes) from chainparamsbase.cpp [source code file]
 * Mainnet PIVX 51473  BCR 51423
 * Testnet PIVX 51475  BCR 52425  (Low-priority, we will circle back around and create a testnet "next-week" or earliest convenience)
 
